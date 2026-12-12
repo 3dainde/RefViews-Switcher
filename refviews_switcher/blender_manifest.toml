@@ -1,0 +1,25 @@
+# RefViews Switcher - Code développé par AuthInteractive.
+# Copyright (C) 2026 AuthInteractive - All rights reserved / Tous droits réservés.
+
+schema_version = "1.0.0"
+
+id = "refviews_switcher"
+version = "1.5.0"
+name = "RefViews Switcher"
+tagline = "Shows the reference image matching the numpad view"
+maintainer = "AuthInteractive"
+type = "add-on"
+
+website = "https://authinteractive.com"
+
+tags = ["3D View", "Modeling"]
+
+blender_version_min = "4.2.0"
+# Pas de version maximale : l'add-on reste installable sur les versions
+# futures (5.x, 6.0). Ajoutez blender_version_max si une version casse l'API.
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 AuthInteractive"]
+
+[permissions]
+files = "Copies the chosen images into the extension folder"
