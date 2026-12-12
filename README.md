@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/images/icon.png" width="96" alt="RefViews Switcher icon">
-</p>
-
 <h1 align="center">RefViews Switcher</h1>
 
 <p align="center">
@@ -17,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/featured.png" alt="RefViews Switcher" width="100%">
+  <img src="docs/images/scene.png" alt="RefViews Switcher in the Blender 3D Viewport" width="100%">
 </p>
 
 ## Overview
@@ -36,6 +32,8 @@ No more hiding and unhiding reference planes by hand while modeling.
 
 ## Features
 
+<img src="docs/images/scene_closeup.png" alt="Reference images around a model" align="right" width="420">
+
 - **Automatic switching** in orthographic views, per viewport (Quad View included)
 - **Perspective toggle** to also show the references in perspective views
 - **One opacity slider** for all reference images
@@ -46,6 +44,8 @@ No more hiding and unhiding reference planes by hand while modeling.
 - Optional **packing into the .blend** to share files with their references
 - **14 languages**, following Blender or set in the add-on preferences
 - Uses Blender's native display options: no timers, no modal operators, no keymap changes
+
+<br clear="right">
 
 ## Installation
 
@@ -61,10 +61,16 @@ on extensions.blender.org.
 | 4.0 / 4.1    | [`RefViews_Switcher-1.5.0-Blender4.0-4.1.zip`](releases/RefViews_Switcher-1.5.0-Blender4.0-4.1.zip) |
 
 1. Download the zip for your Blender version (do not unzip it).
-2. In Blender: **Edit > Preferences > Add-ons > Install from Disk…** and select the zip.
+2. In Blender: **Edit > Preferences > Add-ons**, open the menu at the top right and choose **Install from Disk…**, then select the zip.
 3. Enable **RefViews Switcher**.
 
+<p align="center">
+  <img src="docs/images/preferences.png" alt="RefViews Switcher add-on preferences" width="640">
+</p>
+
 ## Usage
+
+<img src="docs/images/panel.png" alt="RefViews sidebar panel" align="right" width="240">
 
 1. Open the sidebar in the 3D Viewport (`N`) and go to the **RefViews** tab.
 2. Click **Choose…** next to each view and pick an image.
@@ -73,6 +79,8 @@ on extensions.blender.org.
 
 Default values for new scenes, the language and the packing option are in
 **Edit > Preferences > Add-ons > RefViews Switcher**.
+
+<br clear="right">
 
 ## Languages
 
@@ -87,7 +95,7 @@ refviews_switcher/
 ├── translations.py         # UI translations
 └── blender_manifest.toml   # extension manifest (Blender 4.2+)
 releases/                   # installable zips
-docs/images/                # icon and featured image
+docs/images/                # screenshots
 ```
 
 ## Links
